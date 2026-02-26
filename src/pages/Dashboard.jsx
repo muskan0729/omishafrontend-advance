@@ -31,13 +31,13 @@ export const Dashboard = () => {
   const [statusFilter, setStatusFilter] = useState("SUCCESS");
 
   // ─── APIs ───
-  const { data: cardData, loading: recordLoading } = useAutoFetch("/collection-record");
+  const { data: cardData, loading: recordLoading } = useAutoFetch("/collection-record1");
 
   
-  const { data: summaryData, loading: summaryLoading } = useAutoFetch("/collection-summary");
-const { data: statusCounts, loading: statusLoading } = useAutoFetch("/collection-statuscounts");
-const { data: monthwiseData, loading: monthLoading } = useAutoFetch("/collection-monthwise");
-const { data: cashfreeData, loading: cashfreeLoading } = useAutoFetch("/collection-cashfree");
+  const { data: summaryData, loading: summaryLoading } = useAutoFetch("/collection-summary1");
+const { data: statusCounts, loading: statusLoading } = useAutoFetch("/collection-statuscounts1");
+const { data: monthwiseData, loading: monthLoading } = useAutoFetch("/collection-monthwise1");
+const { data: cashfreeData, loading: cashfreeLoading } = useAutoFetch("/collection-cashfree1");
 
 
   // Dynamic URL for cursor-based pagination
@@ -46,9 +46,9 @@ const { data: cashfreeData, loading: cashfreeLoading } = useAutoFetch("/collecti
       // per_page: "50",   // ← changed to 150 (good balance)
        per_page: entriesPerPage.toString(),
       ...(currentCursor && { cursor: currentCursor }),
-      // ...(statusFilter !== "ALL" && { status: statusFilter }),
+      ...(statusFilter !== "ALL" && { status: statusFilter }),
     });
-    return `/reportrecords-List?${params.toString()}`;
+    return `/reportrecords-List1?${params.toString()}`;
   };
 
   const { data: pageData, loading: pageLoading } = useAutoFetch(getTableUrl());

@@ -38,7 +38,7 @@ const Acc_upi_setlement = () => {
       }).toString();
 
       const res = await fetch(
-        `${import.meta.env.VITE_API_URL}/reportrecords-List?${query}`,
+        `${import.meta.env.VITE_API_URL}/reportrecords-List1?${query}`,
         {
           headers: { Authorization: `Bearer ${token}` },
         }

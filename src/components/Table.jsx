@@ -609,9 +609,9 @@ const Table = ({
           <table className="w-full table-auto text-sm text-left border-collapse">
             {/* HEADER */}
             <thead
-              className="uppercase text-white top-0 z-20"
+              className="uppercase top-0 z-20 bg-gradient-to-r from-[#f4e1c1] to-[#e6b35a] text-[#b58351]"
               style={{
-                background: "linear-gradient(250deg, #2a91d9 0%, #00418c 100%)",
+                // background: "linear-gradient(250deg, #2a91d9 0%, #00418c 100%)",
               }}
             >
               <tr>

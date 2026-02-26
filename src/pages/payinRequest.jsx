@@ -18,7 +18,7 @@ export const PayinRequest = () => {
 
   const intervalRef = useRef(null);
 
-  const { data } = useAutoFetch("/collection-record");
+  const { data } = useAutoFetch("/collection-record1");
   const { execute: executePayin, loading } = usePost("/Airpay/request");
   const { execute: executeCheckStatus } = usePost("/payin/status");
   // console.log("collection records", data);
